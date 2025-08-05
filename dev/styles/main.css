@@ -1,0 +1,103 @@
+* {
+  background-color: #9ce928;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+h1 {
+  text-align: center;
+  padding: 60px 0 0 0;
+  font-family: "Orbitron", serif;
+  font-weight: 900;
+  font-size: 50px;
+}
+section .container {
+  display: flex;
+  width: 100%;
+  margin: 0 auto;
+  justify-content: center;
+  align-items: center;
+  font-family: "Orbitron", serif;
+}
+section .container img {
+  width: 260px;
+  margin-right: 5px;
+}
+section #form-cadastro {
+  border: 2px solid #fff;
+  padding: 20px 2px;
+  border-radius: 20px;
+}
+section #form-cadastro button {
+  background-color: #ee9797;
+  max-width: 200px;
+  width: 100%;
+  height: 40px;
+  border-radius: 20px;
+  font-family: "Orbitron", serif;
+  font-size: 15px;
+  display: block;
+  margin: 0 auto;
+  border: none;
+}
+section .formulario label {
+  background-color: #9ce928;
+  width: 60px;
+  display: inline-block;
+  font-size: 15px;
+}
+section .formulario #nome-contato {
+  background-color: aliceblue;
+  width: 380px;
+  margin-bottom: 10px;
+  outline: unset;
+  border-radius: 5px;
+  height: 30px;
+  font-size: 18px;
+}
+section .formulario #DDD {
+  background-color: aliceblue;
+  width: 55px;
+  margin-bottom: 10px;
+  outline: unset;
+  border-radius: 5px;
+  height: 30px;
+  font-size: 18px;
+}
+section .formulario #telefone-contato {
+  background-color: aliceblue;
+  width: 255px;
+  margin-bottom: 10px;
+  outline: unset;
+  border-radius: 5px;
+  height: 30px;
+  font-size: 18px;
+}
+section .formulario div {
+  display: flex;
+  /* Para centralizar o botão */
+  justify-content: center;
+  /* Centraliza horizontalmente */
+  align-items: center;
+  /* Centraliza verticalmente */
+  /* height: 60px; */
+  /* Defina uma altura adequada ou remova para que se adapte ao conteudo */
+}
+section .formulario .botao:hover {
+  background-color: #f02fa6;
+}
+table {
+  width: 100%;
+}
+table table th {
+  font-size: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid #000000;
+  text-align: center;
+}
+table table tr {
+  align-items: center;
+}
+table table tbody {
+  text-align: center;
+}

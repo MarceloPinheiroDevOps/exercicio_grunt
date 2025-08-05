@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Telefônica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+    <header>
+        <h1>AGENDA TELEFÔNICA</h1>
+    </header>
+    <main>
+        <section id="agenda">
+            <div class="container">
+                <img src="../src/imagens/agenda-Photoroom.png" alt="">
+                <div class="formulario">
+                    <form id="form-cadastro">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome-contato" required placeholder="Insira seu nome"><br />
+                        <label for="DDD">D D D:</label>
+                        <input type="number" id="DDD" required="" title="Entre 11 e 99" placeholder="11" min="11" max="99">
+                        <label for="telefone">FONE:</label>
+                        <input type="number" id="telefone-contato" required="" title="No formato 911111111" placeholder="Insira seu telefone" autocomplete="off"><br />
+                        <div>
+                            <button type="submit">CADASTRAR</button>
+                        </div>
+                    </form>
+                    <table cellspacing="0" id="table-agenda" >
+                        <thead>
+                            <tr>
+                                <th>NOME</th>
+                                <th>DDD</th>
+                                <th>TELEFONE</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./scripts/main.min.js"></script>
+</body>
+</html>
